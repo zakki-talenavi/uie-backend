@@ -1,0 +1,445 @@
+[2025-08-29 15:41:09] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 15:41:26] [31merror[39m: Register failed: User already exists
+[2025-08-29 15:54:34] [31merror[39m: Register failed: User already exists
+[2025-08-29 16:02:15] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 16:02:44] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 16:04:06] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 16:04:07] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 16:05:24] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 16:05:29] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 16:08:11] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 16:09:14] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 16:09:33] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 16:09:36] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 16:09:45] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 16:09:57] [31merror[39m: [
+  {
+    "origin": "string",
+    "code": "invalid_format",
+    "format": "email",
+    "pattern": "/^(?!\\.)(?!.*\\.\\.)([A-Za-z0-9_'+\\-\\.]*)[A-Za-z0-9_+-]@([A-Za-z0-9][A-Za-z0-9\\-]*\\.)+[A-Za-z]{2,}$/",
+    "path": [
+      "email"
+    ],
+    "message": "Email tidak valid"
+  }
+]
+[2025-08-29 16:13:25] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 16:26:29] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 16:26:58] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 16:27:10] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 16:27:33] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 16:27:47] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 16:29:46] [32minfo[39m: POST /users/register
+[2025-08-29 16:29:46] [31merror[39m: [
+  {
+    "origin": "string",
+    "code": "invalid_format",
+    "format": "email",
+    "pattern": "/^(?!\\.)(?!.*\\.\\.)([A-Za-z0-9_'+\\-\\.]*)[A-Za-z0-9_+-]@([A-Za-z0-9][A-Za-z0-9\\-]*\\.)+[A-Za-z]{2,}$/",
+    "path": [
+      "email"
+    ],
+    "message": "Email tidak valid"
+  }
+]
+[2025-08-29 16:32:17] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 16:32:22] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 17:05:04] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 17:08:11] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 17:08:40] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 17:08:44] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 17:08:47] [32minfo[39m: POST /users/register
+[2025-08-29 17:08:52] [32minfo[39m: POST /users/register
+[2025-08-29 17:08:52] [32minfo[39m: Registering user: test@example.com
+[2025-08-29 17:08:52] [31merror[39m: User already exists
+[2025-08-29 17:08:58] [32minfo[39m: POST /users/register
+[2025-08-29 17:08:58] [32minfo[39m: Registering user: test@gasexample.com
+[2025-08-29 17:09:11] [32minfo[39m: ✅ Database connected successfully
+[2025-08-29 17:09:15] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 05:30:20] [32minfo[39m: POST /users/registe
+[2025-08-30 05:31:49] [31merror[39m: User already exists
+[2025-08-30 05:31:59] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 05:32:02] [32minfo[39m: POST /users/registe
+[2025-08-30 05:32:23] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 05:32:25] [33mwarn[39m: POST /users/registe
+[2025-08-30 05:32:33] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 05:34:31] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 05:34:31] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 05:34:34] [32minfo[39m: POST /users/registe
+[2025-08-30 05:34:36] [32minfo[39m: POST /users/registe
+[2025-08-30 05:34:43] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 05:35:28] [32minfo[39m: POST /users/registe
+[2025-08-30 05:38:14] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 05:38:26] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 05:40:28] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 05:42:28] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 05:42:35] [33mwarn[39m: 404 POST /users/registe - 1ms
+[2025-08-30 05:42:37] [33mwarn[39m: 404 POST /users/registe - 0ms
+[2025-08-30 05:43:08] [32minfo[39m: Registering user: test@gasexample.com
+[2025-08-30 05:43:08] [31merror[39m: User already exists
+[2025-08-30 05:43:08] [31merror[39m: 500 POST /users/register - 123ms
+[2025-08-30 05:43:24] [32minfo[39m: Registering user: test@gasexample.com
+[2025-08-30 05:43:24] [31merror[39m: User already exists
+[2025-08-30 05:43:24] [31merror[39m: 500 POST /users/register - 93ms
+[2025-08-30 05:47:35] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 05:47:36] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 05:48:05] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 05:48:39] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 05:48:50] [32minfo[39m: Registering user: test@gasexample.com
+[2025-08-30 05:48:50] [31merror[39m: User already exists
+[2025-08-30 05:48:50] [31merror[39m: 500 POST /users/register - 99ms
+[2025-08-30 05:49:13] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 05:49:25] [32minfo[39m: Registering user: test@gasexample.com
+[2025-08-30 05:49:25] [31merror[39m: User already exists
+[2025-08-30 05:49:25] [31merror[39m: 500 POST /users/register - 275ms
+[2025-08-30 05:49:26] [32minfo[39m: Registering user: test@gasexample.com
+[2025-08-30 05:49:26] [31merror[39m: User already exists
+[2025-08-30 05:49:26] [31merror[39m: 500 POST /users/register - 90ms
+[2025-08-30 05:50:28] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 05:50:31] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 05:50:40] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:08:38] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:08:44] [32minfo[39m: Registering user: test@gasexample.com
+[2025-08-30 06:08:44] [31merror[39m: User already exists
+[2025-08-30 06:08:44] [31merror[39m: 500 POST /users/register - 104ms
+[2025-08-30 06:09:04] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:09:10] [32minfo[39m: Registering user: test@gasexample.com
+[2025-08-30 06:09:10] [31merror[39m: User already exists
+[2025-08-30 06:09:11] [31merror[39m: 500 POST /users/register - 94ms
+[2025-08-30 06:09:28] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:09:33] [32minfo[39m: Registering user: test@gasexample.com
+[2025-08-30 06:09:33] [31merror[39m: User already exists
+[2025-08-30 06:09:33] [31merror[39m: 500 POST /users/register - 80ms
+[2025-08-30 06:09:41] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:11:18] [33mwarn[39m: 404 GET / - 0ms
+[2025-08-30 06:11:18] [33mwarn[39m: 404 GET /favicon.ico - 0ms
+[2025-08-30 06:11:32] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:11:37] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:11:38] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:11:53] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:11:53] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:11:55] [32minfo[39m: 200 GET / - 1ms
+[2025-08-30 06:12:00] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:12:01] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:12:02] [32minfo[39m: 200 GET / - 0ms
+[2025-08-30 06:12:02] [32minfo[39m: 200 GET / - 1ms
+[2025-08-30 06:12:03] [32minfo[39m: 200 GET / - 1ms
+[2025-08-30 06:12:03] [32minfo[39m: 200 GET / - 0ms
+[2025-08-30 06:12:03] [32minfo[39m: 200 GET / - 0ms
+[2025-08-30 06:12:04] [32minfo[39m: 200 GET / - 0ms
+[2025-08-30 06:12:04] [32minfo[39m: 200 GET / - 0ms
+[2025-08-30 06:12:08] [32minfo[39m: 200 GET / - 2ms
+[2025-08-30 06:12:08] [32minfo[39m: 200 GET / - 1ms
+[2025-08-30 06:12:08] [32minfo[39m: 200 GET / - 0ms
+[2025-08-30 06:12:08] [32minfo[39m: 200 GET / - 0ms
+[2025-08-30 06:12:56] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:13:06] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:13:30] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:13:36] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:13:40] [32minfo[39m: CORS origin: 
+[2025-08-30 06:13:40] [32minfo[39m: 200 GET / - 0ms
+[2025-08-30 06:13:52] [32minfo[39m: CORS origin: 
+[2025-08-30 06:13:52] [33mwarn[39m: 404 POST /users/registe - 0ms
+[2025-08-30 06:14:07] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:15:05] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:15:07] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:15:09] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:15:30] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:15:53] [32minfo[39m: Registering user: test@gasexample.com
+[2025-08-30 06:15:53] [31merror[39m: User already exists
+[2025-08-30 06:15:53] [31merror[39m: 500 POST /users/register - 90ms
+[2025-08-30 06:19:54] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:24:48] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:24:50] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:24:51] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:25:07] [32minfo[39m: Registering user: test@gasexample.com
+[2025-08-30 06:25:07] [31merror[39m: User already exists
+[2025-08-30 06:25:07] [31merror[39m: 500 POST /users/login - 134ms
+[2025-08-30 06:26:15] [32minfo[39m: Registering user: test@gasexample.com
+[2025-08-30 06:26:15] [31merror[39m: User already exists
+[2025-08-30 06:26:15] [31merror[39m: 500 POST /users/login - 112ms
+[2025-08-30 06:26:16] [32minfo[39m: Registering user: test@gasexample.com
+[2025-08-30 06:26:16] [31merror[39m: User already exists
+[2025-08-30 06:26:16] [31merror[39m: 500 POST /users/login - 100ms
+[2025-08-30 06:26:17] [32minfo[39m: Registering user: test@gasexample.com
+[2025-08-30 06:26:17] [31merror[39m: User already exists
+[2025-08-30 06:26:17] [31merror[39m: 500 POST /users/login - 78ms
+[2025-08-30 06:26:18] [32minfo[39m: Registering user: test@gasexample.com
+[2025-08-30 06:26:18] [31merror[39m: User already exists
+[2025-08-30 06:26:18] [31merror[39m: 500 POST /users/login - 82ms
+[2025-08-30 06:26:19] [32minfo[39m: Registering user: test@gasexample.com
+[2025-08-30 06:26:19] [31merror[39m: User already exists
+[2025-08-30 06:26:19] [31merror[39m: 500 POST /users/login - 71ms
+[2025-08-30 06:26:20] [33mwarn[39m: Login brute-force attempt detected
+[2025-08-30 06:26:20] [33mwarn[39m: 429 POST /users/login - 4ms
+[2025-08-30 06:26:21] [33mwarn[39m: Login brute-force attempt detected
+[2025-08-30 06:26:21] [33mwarn[39m: 429 POST /users/login - 0ms
+[2025-08-30 06:26:22] [33mwarn[39m: Login brute-force attempt detected
+[2025-08-30 06:26:22] [33mwarn[39m: 429 POST /users/login - 1ms
+[2025-08-30 06:26:37] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:26:41] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:28:07] [33mwarn[39m: Too many requests from IP
+[2025-08-30 06:28:07] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:28:19] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:28:20] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:28:30] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:35:56] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:35:59] [32minfo[39m: Registering user: test@gasexample.com
+[2025-08-30 06:35:59] [31merror[39m: User already exists
+[2025-08-30 06:35:59] [31merror[39m: 500 POST /users/register - 112ms
+[2025-08-30 06:36:08] [32minfo[39m: Registering user: test@gasexample.com
+[2025-08-30 06:36:08] [31merror[39m: User already exists
+[2025-08-30 06:36:08] [31merror[39m: 500 POST /users/register - 96ms
+[2025-08-30 06:36:14] [32minfo[39m: Registering user: test@example.com
+[2025-08-30 06:36:14] [31merror[39m: User already exists
+[2025-08-30 06:36:14] [31merror[39m: 500 POST /users/register - 86ms
+[2025-08-30 06:36:21] [32minfo[39m: Registering user: test@example1.com
+[2025-08-30 06:36:21] [32minfo[39m: 200 POST /users/register - 235ms
+[2025-08-30 06:42:00] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:45:06] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:45:22] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:45:31] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:47:14] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 06:47:24] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 13:34:11] [32minfo[39m: Registering user: test@example1.com
+[2025-08-30 13:34:12] [31merror[39m: User already exists
+[2025-08-30 13:34:12] [31merror[39m: 500 POST /users/register - 1304ms
+[2025-08-30 13:35:34] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 13:36:18] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 13:36:22] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 13:36:38] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 13:38:21] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 13:40:38] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 13:40:42] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 13:41:45] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 13:41:50] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 13:42:07] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 13:42:10] [32minfo[39m: Registering user: test@example1.com
+[2025-08-30 13:42:11] [31merror[39m: User already exists
+[2025-08-30 13:42:11] [31merror[39m: 500 POST /users/register - 93ms
+[2025-08-30 13:42:20] [32minfo[39m: Registering user: test@example2.com
+[2025-08-30 13:42:20] [32minfo[39m: 200 POST /users/register - 164ms
+[2025-08-30 13:45:09] [32minfo[39m: Registering user: jackharson@gmail.com
+[2025-08-30 13:45:10] [32minfo[39m: 200 POST /users/register - 808ms
+[2025-08-30 13:45:39] [32minfo[39m: Registering user: jackharson2@gmail.com
+[2025-08-30 13:45:39] [32minfo[39m: 200 POST /users/register - 189ms
+[2025-08-30 14:15:25] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:15:33] [31merror[39m: 500 POST /users/login - 13ms
+[2025-08-30 14:15:46] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:15:52] [31merror[39m: 500 POST /users/login - 5ms
+[2025-08-30 14:17:34] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:17:41] [33mwarn[39m: 400 POST /users/login - 24ms
+[2025-08-30 14:18:05] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:18:10] [33mwarn[39m: 400 POST /users/login - 1ms
+[2025-08-30 14:18:15] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:18:37] [33mwarn[39m: 400 POST /users/login - 0ms
+[2025-08-30 14:19:34] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:19:58] [33mwarn[39m: 400 POST /users/login - 4ms
+[2025-08-30 14:20:10] [33mwarn[39m: 400 POST /users/login - 2ms
+[2025-08-30 14:24:34] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:25:18] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:25:22] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:27:17] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:28:30] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:28:31] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:28:47] [33mwarn[39m: 400 POST /users/login - 4ms
+[2025-08-30 14:28:48] [33mwarn[39m: 400 POST /users/login - 0ms
+[2025-08-30 14:29:18] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:29:28] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:30:09] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:30:22] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:30:29] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:30:32] [32minfo[39m: User login attempt: test@example2.com
+[2025-08-30 14:30:32] [32minfo[39m: 200 POST /users/login - 147ms
+[2025-08-30 14:30:57] [32minfo[39m: 200 GET /users/me - 1ms
+[2025-08-30 14:32:55] [32minfo[39m: 200 GET /users/me - 0ms
+[2025-08-30 14:32:58] [32minfo[39m: 200 GET /users/me - 0ms
+[2025-08-30 14:40:00] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:40:02] [32minfo[39m: 200 GET /users/me - 8ms
+[2025-08-30 14:44:39] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:44:54] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:45:34] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:47:53] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:47:57] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:48:01] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:48:20] [32minfo[39m: 200 POST /users/login - 149ms
+[2025-08-30 14:50:35] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:51:29] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:51:31] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:52:00] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:52:01] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:52:02] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:52:27] [33mwarn[39m: 401 POST /users/logout - 0ms
+[2025-08-30 14:53:15] [32minfo[39m: 200 POST /users/logout - 359ms
+[2025-08-30 14:54:46] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:54:48] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:54:52] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 14:55:15] [33mwarn[39m: 401 POST /users/logout - 0ms
+[2025-08-30 14:55:20] [33mwarn[39m: 401 POST /users/logout - 0ms
+[2025-08-30 15:00:24] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 15:01:28] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 15:02:31] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 15:04:08] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 15:05:11] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 15:05:14] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 15:05:17] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 15:14:14] [33mwarn[39m: 401 GET /users/me - 775ms
+[2025-08-30 15:14:21] [32minfo[39m: 200 POST /users/login - 256ms
+[2025-08-30 15:14:30] [31merror[39m: 500 GET /users/me - 310ms
+[2025-08-30 15:16:39] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 15:16:45] [33mwarn[39m: 403 GET /users/me - 238ms
+[2025-08-30 15:17:36] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 15:17:41] [33mwarn[39m: 403 GET /users/me - 234ms
+[2025-08-30 15:17:47] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 15:18:40] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 15:18:41] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 15:18:44] [33mwarn[39m: 403 GET /users/me - 219ms
+[2025-08-30 15:18:55] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 15:18:59] [33mwarn[39m: 403 GET /users/me - 150ms
+[2025-08-30 15:19:40] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 15:19:44] [32minfo[39m: User Role Data:
+[2025-08-30 15:19:44] [33mwarn[39m: 403 GET /users/me - 153ms
+[2025-08-30 15:20:00] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 15:20:01] [32minfo[39m: ✅ Database connected successfully
+[2025-08-30 15:20:04] [32minfo[39m: User Role Data:
+[2025-08-30 15:20:04] [33mwarn[39m: 403 GET /users/me - 153ms
+[2025-08-31 20:01:19] [32minfo[39m: 200 GET / - 26ms
+[2025-08-31 20:20:30] [33mwarn[39m: 401 GET /users/me - 122ms
+[2025-08-31 20:20:38] [32minfo[39m: 200 POST /users/login - 1569ms
+[2025-08-31 20:25:59] [32minfo[39m: User Role Data:
+[2025-08-31 20:25:59] [33mwarn[39m: 403 GET /users/me - 44432ms
+[2025-08-31 20:27:24] [32minfo[39m: User Role Data:
+[2025-08-31 20:27:24] [33mwarn[39m: 403 GET /users/me - 290ms
+[2025-08-31 20:29:15] [32minfo[39m: User Role Data:
+[2025-08-31 20:29:15] [33mwarn[39m: 403 GET /users/me - 440ms
+[2025-08-31 21:00:11] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 21:01:56] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 21:02:06] [32minfo[39m: User Role Data:
+[2025-08-31 21:02:06] [33mwarn[39m: 403 GET /users/me - 205ms
+[2025-08-31 21:02:29] [32minfo[39m: 200 POST /users/login - 292ms
+[2025-08-31 21:02:45] [32minfo[39m: 200 POST /users/login - 403ms
+[2025-08-31 21:22:46] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 21:35:57] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 21:36:02] [32minfo[39m: 200 POST /users/login - 413ms
+[2025-08-31 21:42:36] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 21:43:02] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 21:43:12] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 21:44:29] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 21:44:30] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 21:45:33] [31merror[39m: 500 POST /users/login - 272ms
+[2025-08-31 21:52:12] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 21:52:22] [32minfo[39m: 200 POST /users/login - 216ms
+[2025-08-31 15:07:07] [33mwarn[39m: 401 GET /users/me - 4ms
+[2025-08-31 15:14:08] [33mwarn[39m: 401 GET /users/me - 3ms
+[2025-08-31 15:14:30] [33mwarn[39m: 401 GET /users/me - 1ms
+[2025-08-31 15:14:30] [31merror[39m: ❌ Database connection failed: Error: Unable to connect. Is the computer able to access the url?
+[2025-08-31 15:14:58] [33mwarn[39m: 401 GET /users/me - 1ms
+[2025-08-31 22:27:27] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 22:27:31] [32minfo[39m: 200 GET /health - 7ms
+[2025-08-31 22:28:35] [32minfo[39m: 200 GET /health - 1ms
+[2025-08-31 22:29:41] [31merror[39m: 500 GET /ready - 1ms
+[2025-08-31 22:29:54] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 22:29:59] [32minfo[39m: 200 GET /ready - 98ms
+[2025-08-31 22:30:16] [32minfo[39m: 200 GET /health - 1ms
+[2025-08-31 22:30:24] [32minfo[39m: 200 GET /ready - 101ms
+[2025-08-31 22:30:51] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 22:35:44] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 22:37:07] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 22:37:33] [32minfo[39m: 200 GET / - 5ms
+[2025-08-31 22:42:55] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 22:42:55] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 22:43:00] [32minfo[39m: 200 GET / - 1ms
+[2025-08-31 22:44:58] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 22:45:18] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 22:45:26] [32minfo[39m: 200 GET / - 1ms
+[2025-08-31 22:45:38] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 22:45:44] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 22:46:03] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 22:46:23] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 22:46:49] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 22:46:51] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 22:46:54] [32minfo[39m: 200 GET / - 1ms
+[2025-08-31 22:47:31] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 22:47:41] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 22:47:46] [32minfo[39m: 200 GET / - 1ms
+[2025-08-31 22:48:00] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 15:57:46] [33mwarn[39m: 401 GET /users/me - 4ms
+[2025-08-31 23:28:47] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 23:28:50] [33mwarn[39m: 401 POST /users/login - 115ms
+[2025-08-31 23:30:20] [32minfo[39m: 200 GET /health - 1ms
+[2025-08-31 23:30:55] [32minfo[39m: 200 POST /users/register - 840ms
+[2025-08-31 23:32:10] [32minfo[39m: 200 POST /users/register - 434ms
+[2025-08-31 23:32:28] [32minfo[39m: 200 POST /users/login - 621ms
+[2025-08-31 23:32:46] [33mwarn[39m: 401 GET /users/me - 5ms
+[2025-08-31 23:33:04] [32minfo[39m: User Role Data:
+[2025-08-31 23:33:04] [33mwarn[39m: 403 GET /users/me - 516ms
+[2025-08-31 23:33:24] [32minfo[39m: ✅ Database connected successfully
+[2025-08-31 23:33:29] [32minfo[39m: 200 GET /users/me - 78ms
+[2025-09-01 08:47:49] [33mwarn[39m: 401 GET /users/me - 2ms
+[2025-09-01 08:48:16] [32minfo[39m: 200 POST /users/login - 2311ms
+[2025-09-01 08:48:41] [33mwarn[39m: 401 GET /users/me - 0ms
+[2025-09-01 08:48:59] [32minfo[39m: 200 GET /users/me - 93ms
+[2025-09-01 16:06:15] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:06:23] [33mwarn[39m: 401 GET /users/me - 10ms
+[2025-09-01 16:06:32] [32minfo[39m: 200 POST /users/login - 1448ms
+[2025-09-01 16:07:09] [32minfo[39m: 200 GET /users/me - 774ms
+[2025-09-01 16:07:13] [32minfo[39m: 200 GET /users/me - 162ms
+[2025-09-01 16:07:15] [32minfo[39m: 200 GET /users/me - 289ms
+[2025-09-01 16:08:48] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:08:53] [32minfo[39m: 200 GET /users/me - 163ms
+[2025-09-01 16:09:43] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:09:46] [32minfo[39m: 200 GET /users/me - 143ms
+[2025-09-01 16:09:55] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:09:57] [32minfo[39m: 200 GET /users/me - 134ms
+[2025-09-01 16:10:08] [32minfo[39m: 200 GET /users/me - 102ms
+[2025-09-01 16:14:35] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:14:44] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:14:47] [32minfo[39m: 200 GET /users/me - 95ms
+[2025-09-01 16:15:06] [32minfo[39m: 200 GET /health - 1ms
+[2025-09-01 16:18:51] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:18:52] [32minfo[39m: 200 GET /users/me - 100ms
+[2025-09-01 16:18:54] [32minfo[39m: 200 GET /users/me - 122ms
+[2025-09-01 16:18:55] [32minfo[39m: 200 GET /users/me - 71ms
+[2025-09-01 16:19:02] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:19:19] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:22:56] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:27:42] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:28:27] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:29:39] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:29:41] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:31:29] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:31:48] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:32:04] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:32:04] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:32:07] [32minfo[39m: 200 GET /users/me - 134ms
+[2025-09-01 16:35:06] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:35:11] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:35:14] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:35:17] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:35:20] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:35:27] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:35:30] [32minfo[39m: 200 GET /users/me - 106ms
+[2025-09-01 16:35:39] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:35:40] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:35:41] [32minfo[39m: 201 GET /users/me - 99ms
+[2025-09-01 16:35:49] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:37:03] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:37:33] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:37:42] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:37:58] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:38:28] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:38:34] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:39:15] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:39:40] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:39:45] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:39:47] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:39:51] [32minfo[39m: 200 POST /users/login - 589ms
+[2025-09-01 16:40:03] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:40:04] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:40:06] [32minfo[39m: 200 POST /users/login - 494ms
+[2025-09-01 16:40:11] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:40:19] [32minfo[39m: 200 POST /users/login - 464ms
+[2025-09-01 16:40:23] [32minfo[39m: ✅ Database connected successfully
+[2025-09-01 16:40:43] [32minfo[39m: 200 GET /users/me - 97ms
+[2025-09-01 16:42:10] [32minfo[39m: ✅ Database connected successfully

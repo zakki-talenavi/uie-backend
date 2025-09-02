@@ -1,0 +1,74 @@
+[2025-08-29 15:41:26] [31merror[39m: Register failed: User already exists
+[2025-08-29 15:54:34] [31merror[39m: Register failed: User already exists
+[2025-08-29 16:09:57] [31merror[39m: [
+  {
+    "origin": "string",
+    "code": "invalid_format",
+    "format": "email",
+    "pattern": "/^(?!\\.)(?!.*\\.\\.)([A-Za-z0-9_'+\\-\\.]*)[A-Za-z0-9_+-]@([A-Za-z0-9][A-Za-z0-9\\-]*\\.)+[A-Za-z]{2,}$/",
+    "path": [
+      "email"
+    ],
+    "message": "Email tidak valid"
+  }
+]
+[2025-08-29 16:29:46] [31merror[39m: [
+  {
+    "origin": "string",
+    "code": "invalid_format",
+    "format": "email",
+    "pattern": "/^(?!\\.)(?!.*\\.\\.)([A-Za-z0-9_'+\\-\\.]*)[A-Za-z0-9_+-]@([A-Za-z0-9][A-Za-z0-9\\-]*\\.)+[A-Za-z]{2,}$/",
+    "path": [
+      "email"
+    ],
+    "message": "Email tidak valid"
+  }
+]
+[2025-08-29 17:08:52] [31merror[39m: User already exists
+[2025-08-30 05:31:49] [31merror[39m: User already exists
+[2025-08-30 05:43:08] [31merror[39m: User already exists
+[2025-08-30 05:43:08] [31merror[39m: 500 POST /users/register - 123ms
+[2025-08-30 05:43:24] [31merror[39m: User already exists
+[2025-08-30 05:43:24] [31merror[39m: 500 POST /users/register - 93ms
+[2025-08-30 05:48:50] [31merror[39m: User already exists
+[2025-08-30 05:48:50] [31merror[39m: 500 POST /users/register - 99ms
+[2025-08-30 05:49:25] [31merror[39m: User already exists
+[2025-08-30 05:49:25] [31merror[39m: 500 POST /users/register - 275ms
+[2025-08-30 05:49:26] [31merror[39m: User already exists
+[2025-08-30 05:49:26] [31merror[39m: 500 POST /users/register - 90ms
+[2025-08-30 06:08:44] [31merror[39m: User already exists
+[2025-08-30 06:08:44] [31merror[39m: 500 POST /users/register - 104ms
+[2025-08-30 06:09:10] [31merror[39m: User already exists
+[2025-08-30 06:09:11] [31merror[39m: 500 POST /users/register - 94ms
+[2025-08-30 06:09:33] [31merror[39m: User already exists
+[2025-08-30 06:09:33] [31merror[39m: 500 POST /users/register - 80ms
+[2025-08-30 06:15:53] [31merror[39m: User already exists
+[2025-08-30 06:15:53] [31merror[39m: 500 POST /users/register - 90ms
+[2025-08-30 06:25:07] [31merror[39m: User already exists
+[2025-08-30 06:25:07] [31merror[39m: 500 POST /users/login - 134ms
+[2025-08-30 06:26:15] [31merror[39m: User already exists
+[2025-08-30 06:26:15] [31merror[39m: 500 POST /users/login - 112ms
+[2025-08-30 06:26:16] [31merror[39m: User already exists
+[2025-08-30 06:26:16] [31merror[39m: 500 POST /users/login - 100ms
+[2025-08-30 06:26:17] [31merror[39m: User already exists
+[2025-08-30 06:26:17] [31merror[39m: 500 POST /users/login - 78ms
+[2025-08-30 06:26:18] [31merror[39m: User already exists
+[2025-08-30 06:26:18] [31merror[39m: 500 POST /users/login - 82ms
+[2025-08-30 06:26:19] [31merror[39m: User already exists
+[2025-08-30 06:26:19] [31merror[39m: 500 POST /users/login - 71ms
+[2025-08-30 06:35:59] [31merror[39m: User already exists
+[2025-08-30 06:35:59] [31merror[39m: 500 POST /users/register - 112ms
+[2025-08-30 06:36:08] [31merror[39m: User already exists
+[2025-08-30 06:36:08] [31merror[39m: 500 POST /users/register - 96ms
+[2025-08-30 06:36:14] [31merror[39m: User already exists
+[2025-08-30 06:36:14] [31merror[39m: 500 POST /users/register - 86ms
+[2025-08-30 13:34:12] [31merror[39m: User already exists
+[2025-08-30 13:34:12] [31merror[39m: 500 POST /users/register - 1304ms
+[2025-08-30 13:42:11] [31merror[39m: User already exists
+[2025-08-30 13:42:11] [31merror[39m: 500 POST /users/register - 93ms
+[2025-08-30 14:15:33] [31merror[39m: 500 POST /users/login - 13ms
+[2025-08-30 14:15:52] [31merror[39m: 500 POST /users/login - 5ms
+[2025-08-30 15:14:30] [31merror[39m: 500 GET /users/me - 310ms
+[2025-08-31 21:45:33] [31merror[39m: 500 POST /users/login - 272ms
+[2025-08-31 15:14:30] [31merror[39m: ❌ Database connection failed: Error: Unable to connect. Is the computer able to access the url?
+[2025-08-31 22:29:41] [31merror[39m: 500 GET /ready - 1ms

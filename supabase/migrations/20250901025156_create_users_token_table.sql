@@ -1,0 +1,11 @@
+CREATE TABLE public.user_tokens (
+  id BIGSERIAL PRIMARY KEY,
+  user_id UUID NOT NULL REFERENCES public.users(id) ON DELETE CASCADE,
+  token TEXT NOT NULL,
+  device_info TEXT,
+  device_id TEXT,
+  ip_address TEXT,
+  revoked BOOLEAN DEFAULT FALSE NOT NULL,
+  created_at TIMESTAMP WITHOUT TIME ZONE DEFAULT NOW() NOT NULL,
+  expires_at TIMESTAMP WITHOUT TIME ZONE NOT NULL
+);
